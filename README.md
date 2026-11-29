@@ -1,7 +1,7 @@
 
 # EPA Fruit Machine
 
-![EPA Banner](/EPA_Game_banner.png)
+![EPA Banner](/EPA_Game_demo.gif)
 
 A fruit machine style game that demonstrates how End-Point Assessment (EPA) grading works for apprenticeships in England. Pull the lever, watch the two reels spin, and see how the two assessment grades combine into one overall result.
 
