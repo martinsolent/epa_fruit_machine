@@ -3,11 +3,11 @@
 
 ![EPA Banner](/EPA_Game_banner.png)
 
-A fruit machine style game that demonstrates how End-Point Assessment (EPA) grading works for UK apprenticeships. Pull the lever, watch the two reels spin, and see how the two assessment grades combine into one overall result.
+A fruit machine style game that demonstrates how End-Point Assessment (EPA) grading works for apprenticeships in England. Pull the lever, watch the two reels spin, and see how the two assessment grades combine into one overall result.
 
 ## What is an End-Point Assessment?
 
-Most UK apprenticeship standards end with an End-Point Assessment. An independent assessor checks the apprentice against the standard, separate from the training provider and employer. Many standards use two components to make this judgement. Examples include a knowledge test paired with a practical observation, or a portfolio paired with a professional discussion.
+Most apprenticeship standards in England end with an End-Point Assessment. An independent assessor checks the apprentice against the standard, separate from the training provider and employer. Many standards use two components to make this judgement. Examples include a knowledge test paired with a practical observation, or a portfolio paired with a professional discussion.
 
 Each component gets its own grade first. The two component grades then combine into a single overall grade for the apprenticeship.
 
@@ -56,3 +56,7 @@ The game includes:
 ## Note on accuracy
 
 Grading rules vary between apprenticeship standards. Check the specific standard and assessment plan for the apprenticeship you are working with before treating this as a definitive guide. This app is for teaching and demonstration purposes.
+
+## Licence
+
+MIT licensed. See [LICENSE](LICENSE).
